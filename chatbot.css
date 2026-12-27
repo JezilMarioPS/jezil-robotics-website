@@ -1,0 +1,49 @@
+/* Jezil Robotics site helper. Uses the site's colour variables when present. */
+.jrb{--jrb-acc:var(--acc,#ffc21a);--jrb-night:var(--night,#0c0f10);--jrb-bg:var(--bg2,#151a1b);--jrb-ink:var(--ink,#eef1f0);--jrb-soft:var(--soft,#a7b0b1);--jrb-line:var(--line,#252b2c);
+  position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:60;font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.45}
+.jrb *{box-sizing:border-box}
+.jrb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.jrb-launcher{display:flex;align-items:center;gap:8px;margin-left:auto;height:48px;padding:0 18px 0 14px;border:1px solid rgba(255,194,26,.55);border-radius:999px;background:var(--jrb-night);color:#fff;font:600 15px/1 "Space Grotesk",Inter,sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform .2s,border-color .2s}
+.jrb-launcher:hover{transform:translateY(-2px);border-color:var(--jrb-acc)}
+.jrb-launcher svg{width:22px;height:22px;fill:none;stroke:var(--jrb-acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.jrb-open .jrb-launcher .jrb-ltext{display:none}
+.jrb-open .jrb-launcher{padding:0 13px}
+.jrb-launcher:focus-visible,.jrb-close:focus-visible,.jrb-send:focus-visible,.jrb-chip:focus-visible,.jrb-link:focus-visible,.jrb-log:focus-visible,.jrb-foot a:focus-visible{outline:3px solid var(--jrb-acc);outline-offset:2px}
+.jrb-panel{display:flex;flex-direction:column;width:min(370px,calc(100vw - 32px));height:min(520px,calc(100vh - 110px));margin-bottom:12px;background:var(--jrb-bg);color:var(--jrb-ink);border:1px solid var(--jrb-line);border-radius:20px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35);animation:jrb-in .22s ease-out}
+.jrb-panel[hidden]{display:none}
+@keyframes jrb-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.jrb-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 14px 14px 18px;background:var(--jrb-night);color:#fff;border-bottom:3px solid var(--jrb-acc)}
+.jrb-title{margin:0;font:600 17px/1.2 "Space Grotesk",Inter,sans-serif;letter-spacing:-.01em}
+.jrb-subtitle{margin:2px 0 0;font-size:12.5px;color:var(--nightsoft,#9aa4a5)}
+.jrb-close{flex:none;display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:12px;background:transparent;color:#fff;cursor:pointer}
+.jrb-close:hover{background:rgba(255,255,255,.08)}
+.jrb-close svg,.jrb-send svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.jrb-log{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:16px;display:flex;flex-direction:column;gap:10px}
+.jrb-msg{max-width:88%;padding:10px 13px;border-radius:16px}
+.jrb-msg p{margin:0}
+.jrb-bot{align-self:flex-start;background:var(--bg,#0e1112);border:1px solid var(--jrb-line);border-bottom-left-radius:6px}
+.jrb-you{align-self:flex-end;background:var(--jrb-acc);color:#111415;border-bottom-right-radius:6px}
+.jrb-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.jrb-link{display:inline-block;padding:5px 10px;border-radius:999px;border:1px solid var(--jrb-acc);color:var(--acc2,#ffd24d);text-decoration:none;font-size:13.5px;font-weight:600;word-break:break-all}
+.jrb-link:hover{background:rgba(255,194,26,.12)}
+.jrb-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
+.jrb-chip{padding:8px 12px;border-radius:999px;border:1px solid var(--jrb-line);background:transparent;color:var(--jrb-ink);font:500 13.5px/1.2 Inter,system-ui,sans-serif;cursor:pointer;transition:border-color .2s}
+.jrb-chip:hover{border-color:var(--jrb-acc)}
+.jrb-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--jrb-line)}
+.jrb-input{flex:1;min-width:0;height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--jrb-line);background:var(--bg,#0e1112);color:var(--jrb-ink);font:16px Inter,system-ui,sans-serif}
+.jrb-input:focus{outline:2px solid var(--jrb-acc);outline-offset:0;border-color:transparent}
+.jrb-send{flex:none;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:12px;background:var(--jrb-acc);color:#111415;cursor:pointer}
+.jrb-foot{margin:0;padding:0 14px 12px;font-size:12px;color:var(--jrb-soft)}
+.jrb-foot a{color:inherit}
+/* Phones: small round button, panel as a bottom sheet, page gets room so the button never hides the footer. */
+@media(max-width:640px){
+  body.jrb-has{padding-bottom:76px}
+  .jrb{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom))}
+  .jrb-launcher{width:48px;padding:0;justify-content:center}
+  .jrb-launcher .jrb-ltext{display:none}
+  .jrb-open{left:0;right:0;bottom:0}
+  .jrb-open .jrb-launcher{display:none}
+  .jrb-panel{width:100%;height:min(78vh,560px);margin:0;border-radius:20px 20px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom)}
+}
+@media(prefers-reduced-motion:reduce){.jrb-panel{animation:none}.jrb-launcher{transition:none}.jrb-launcher:hover{transform:none}}
+@media print{.jrb{display:none}}

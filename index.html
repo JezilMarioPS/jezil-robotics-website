@@ -3,16 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jezil Robotics</title>
-<meta name="claude:search" content="A polished draft website for a robotics and embedded systems company that builds custom solutions for clients and funded programmes. It opens with a full-width photo-style image of a white robot arm in a lab under the headline, then a grid of six image cards for capability areas, example problems, a four-step process, project sizes and a contact panel. Graphite and light grey with a coral accent and gentle scroll animations. Similar to a premium engineering services landing page.">
+<title>Jezil Robotics | Custom robots, motor controllers and embedded systems</title>
+<meta name="claude:search" content="Website for Jezil Robotics, a robotics and embedded systems company that builds custom solutions for clients, colleges and funded programmes. Full-width photo-style hero of a white robot arm, a grid of five concept image cards for capability areas, example problems, who we work with, a four-step process, FAQ and a contact panel. Graphite with a yellow accent and gentle scroll animations.">
 <link rel="icon" href="logo/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="logo/favicon-32.png">
 <link rel="apple-touch-icon" href="logo/apple-touch-icon-180.png">
+<link rel="canonical" href="https://jezilrobotics.in/">
+<meta name="theme-color" content="#0c0f10">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jezil Robotics">
+<meta property="og:url" content="https://jezilrobotics.in/">
 <meta property="og:title" content="Jezil Robotics">
 <meta property="og:description" content="Robotics and embedded systems, built around your need.">
 <meta property="og:image" content="https://jezilrobotics.in/logo/share-1200x630.png">
-<meta name="description" content="Jezil Robotics designs and builds custom robots, motor controllers, electronics and monitoring systems.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jezil Robotics logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jezil Robotics">
+<meta name="twitter:description" content="Robotics and embedded systems, built around your need.">
+<meta name="twitter:image" content="https://jezilrobotics.in/logo/share-1200x630.png">
+<meta name="description" content="Jezil Robotics designs and builds custom robots, motor controllers, embedded electronics, firmware and monitoring systems for companies, colleges and funded programmes. Projects of any size.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="images/hero-robot-arm.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Jezil Robotics","url":"https://jezilrobotics.in/","logo":"https://jezilrobotics.in/logo/apple-touch-icon-180.png","email":"hello@jezilrobotics.in","description":"Custom robots, motor controllers, embedded electronics, firmware and monitoring systems."}</script>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f3f4f3,#0e1112);--bg2:light-dark(#ffffff,#151a1b);--ink:light-dark(#111415,#eef1f0);--soft:light-dark(#525a5c,#a7b0b1);--line:light-dark(#e0e4e3,#252b2c);--acc:#ffc21a;--acc2:light-dark(#8a6400,#ffd24d);--night:#0c0f10;--nightsoft:#9aa4a5}
@@ -30,7 +45,7 @@ nav .w{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;justify-conte
 .logo img{height:44px;width:auto;display:block}
 nav ul{display:flex;flex-wrap:wrap;gap:2px 26px;list-style:none;margin:0;padding:0;align-items:center}
 nav ul{flex-wrap:nowrap}
-@media(max-width:820px){nav ul li:not(:last-child){display:none}nav .w{flex-wrap:nowrap;padding-block:10px}.logo img{height:38px}nav .cta{padding:8px 14px!important;font-size:15px;white-space:nowrap}.hero{padding-top:70px}.kick{margin-top:8px}}
+@media(max-width:820px){#nav ul li:not(:last-child){display:none}nav .w{flex-wrap:nowrap;padding-block:10px}.logo img{height:38px}nav .cta{padding:8px 14px!important;font-size:15px;white-space:nowrap}.hero{padding-top:70px}.kick{margin-top:8px}}
 @media(max-width:360px){.logo img{height:32px}nav .cta{padding:7px 12px!important;font-size:14px}}
 nav ul a{color:#c9d0d1;text-decoration:none;font-weight:500;padding:10px 0;display:inline-block}
 nav ul a:hover{color:#fff}
@@ -104,15 +119,42 @@ footer .w{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between
 @media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.tile:nth-child(n){grid-column:span 1}.steps{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:1280px){.w{max-width:1992px;padding-inline:clamp(40px,5vw,96px)}.hero .w{min-height:min(90vh,860px)}.lede{font-size:19px}.tile:nth-child(1),.tile:nth-child(2){min-height:440px}.tile:nth-child(n+3){min-height:340px}.bento,.ex{gap:20px}.steps{gap:40px}.contact{padding:64px clamp(48px,5vw,96px)}}
 @media(min-width:1800px){.tile:nth-child(1),.tile:nth-child(2){min-height:520px}.tile:nth-child(n+3){min-height:380px}.ex b{font-size:23px}}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--acc);color:#17191e;padding:10px 16px;border-radius:10px;font-weight:600;text-decoration:none}.skip:focus{top:12px}
+.btn:focus-visible,nav a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.who div{border:1px solid var(--line);background:var(--bg2);border-radius:22px;padding:26px;transition:border-color .3s,transform .3s}
+.who div:hover{border-color:var(--acc);transform:translateY(-4px)}
+.who .ic{width:44px;height:44px;border-radius:12px;background:#ffc21a1f;display:grid;place-items:center;margin-bottom:16px}
+.who .ic svg{width:24px;height:24px;stroke:var(--acc2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.who b{display:block;font-family:"Space Grotesk",sans-serif;font-size:19px;line-height:1.25;margin-bottom:8px}
+.who p{margin:0;color:var(--soft);font-size:15px}
+.faq{max-width:880px;display:grid;gap:12px}
+.faq details{border:1px solid var(--line);background:var(--bg);border-radius:18px;padding:0 24px;transition:border-color .3s}
+.faq details[open]{border-color:var(--acc)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:"Space Grotesk",sans-serif;font-size:19px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:26px;line-height:1;color:var(--acc2);transition:transform .3s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{margin:0 0 20px;color:var(--soft);max-width:60em}
+.cbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+footer{border-top:1px solid var(--line)}
+footer nav{position:static;border:0;background:none;backdrop-filter:none}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
+footer .links a{color:var(--soft);text-decoration:none}footer .links a:hover{color:var(--ink)}
+footer .mailto{color:var(--ink);text-decoration:none;font-weight:500}
+@media(max-width:1100px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.who{grid-template-columns:minmax(0,1fr)}.faq details{padding:0 18px}.faq summary{font-size:17px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="chatbot.css">
 </head>
 <body class="nojs">
+<a class="skip" href="#main">Skip to content</a>
 <nav id="nav"><div class="w"><a class="logo" href="#top"><img src="logo/jezil-robotics-logo-block.svg" alt="Jezil Robotics" width="155" height="44"></a>
-<ul><li><a href="#capabilities">Capabilities</a></li><li><a href="#examples">Examples</a></li><li><a href="#process">Process</a></li><li><a class="cta" href="#contact">Start a project</a></li></ul></div></nav>
+<ul><li><a href="#capabilities">Capabilities</a></li><li><a href="#examples">Examples</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li><li><a class="cta" href="#contact">Start a project</a></li></ul></div></nav>
 
 <header class="hero" id="top">
-<div class="bg" aria-hidden="true"><img src="images/hero-robot-arm.jpg" alt=""></div><span class="tag">Concept image</span>
+<div class="bg" aria-hidden="true"><img src="images/hero-robot-arm.jpg" alt="" fetchpriority="high" decoding="async"></div><span class="tag">Concept image</span>
 <div class="w">
 <div class="rv">
 <span class="kick"><i></i>Robotics and embedded systems</span>
@@ -125,6 +167,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between
 <div class="strip" aria-hidden="true"><div><span>Mechanical design</span><b>/</b><span>Electronics</span><b>/</b><span>Firmware</span><b>/</b><span>Motion control</span><b>/</b><span>Navigation</span><b>/</b><span>IoT and monitoring</span><b>/</b><span>Testing</span><b>/</b><span>Mechanical design</span><b>/</b><span>Electronics</span><b>/</b><span>Firmware</span><b>/</b><span>Motion control</span><b>/</b><span>Navigation</span><b>/</b><span>IoT and monitoring</span><b>/</b><span>Testing</span><b>/</b></div></div>
 </header>
 
+<main id="main">
 <section id="capabilities"><div class="w">
 <p class="eyebrow rv">Capabilities</p>
 <h2 class="rv">What we can build for you</h2>
@@ -145,7 +188,19 @@ footer .w{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between
 </div>
 </div></section>
 
-<section id="process"><div class="w">
+<section id="who"><div class="w">
+<p class="eyebrow rv">Who we work with</p>
+<h2 class="rv">Built for teams with a real problem to solve</h2>
+<p class="sub rv">Whether you need one board or a complete robot, the work starts with your need. Clients anywhere in India and abroad are welcome, and much of the work can be done remotely.</p>
+<div class="who">
+<div class="rv"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V9l5 3V9l5 3V5h4v16"/></svg></span><b>Companies and manufacturers</b><p>Custom controllers, test rigs, automation and monitoring for your products and plants.</p></div>
+<div class="rv"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/></svg></span><b>Startups and product teams</b><p>Turn an idea into a working prototype you can test, show and build on.</p></div>
+<div class="rv"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><b>Colleges and researchers</b><p>Prototypes, lab setups and hands-on support for research and academic projects.</p></div>
+<div class="rv"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><b>Grant and funded programmes</b><p>Engineering partner for funded work, with clear stages and documentation.</p></div>
+</div>
+</div></section>
+
+<section id="process" class="alt"><div class="w">
 <p class="eyebrow rv">Process</p>
 <h2 class="rv">How we work with you</h2>
 <p class="sub rv">Clear steps, so you know what you get at every stage.</p>
@@ -159,12 +214,29 @@ footer .w{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between
 <div class="sizes rv"><span>Small fixes and modules</span><span>Single boards and controllers</span><span>Prototypes</span><span>Complete robots and systems</span><span>Grant and funded programmes</span></div>
 </div></section>
 
+<section id="faq"><div class="w">
+<p class="eyebrow rv">FAQ</p>
+<h2 class="rv">Common questions</h2>
+<div class="faq rv">
+<details><summary>What kind of projects do you take on?</summary><p>Robotics and embedded systems of any size: custom robots, motor controllers, circuit boards and firmware, navigation, and monitoring or IoT systems.</p></details>
+<details><summary>Do you take on small projects?</summary><p>Yes. A single board, a firmware fix or one module is welcome, as well as complete robots and systems.</p></details>
+<details><summary>How do we get started?</summary><p>Email us what you need, with any drawings, photos or deadlines you have. We will reply with a first idea and the next steps.</p></details>
+<details><summary>How is a project priced?</summary><p>We quote after we understand the problem, budget and constraints. Larger projects can be split into stages, so you decide one step at a time.</p></details>
+<details><summary>Do you work with clients in other places, or remotely?</summary><p>Yes. Clients anywhere in India and abroad are welcome. Remote work is available, including firmware development and other work that does not need us on site.</p></details>
+<details><summary>Do you work with colleges and research groups?</summary><p>Yes. We build proof-of-concept prototypes and give hands-on support to research and academic projects.</p></details>
+</div>
+</div></section>
+
 <section id="contact" style="padding-top:0"><div class="w"><div class="contact rv">
-<div><h2>Have a project in mind?</h2><p>Tell us what you need. We will reply with a first idea and the next steps.</p></div>
+<div><h2>Have a project in mind?</h2><p>Tell us what you need. We will reply with a first idea and the next steps.</p><div class="cbtns"><a class="btn" href="mailto:hello@jezilrobotics.in?subject=Project%20enquiry">Email us about your project</a></div></div>
 <div><img class="mark" src="logo/jezil-robotics-icon.svg" alt="" width="64" height="64"><p>Email us</p><div class="mail"><a href="mailto:hello@jezilrobotics.in" style="color:inherit;text-decoration:none;border-bottom:2px solid var(--acc)">hello@jezilrobotics.in</a></div></div>
 </div></div></section>
 
-<footer><div class="w"><span class="fl"><img src="logo/jezil-robotics-logo-block.svg" alt="Jezil Robotics" width="127" height="36">© 2026</span></div></footer>
+</main>
+
+<footer><div class="w"><span class="fl"><img src="logo/jezil-robotics-logo-block.svg" alt="Jezil Robotics" width="127" height="36" loading="lazy"></span>
+<nav aria-label="Footer"><ul class="links"><li><a href="#capabilities">Capabilities</a></li><li><a href="#examples">Examples</a></li><li><a href="#who">Who we work with</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
+<span><a class="mailto" href="mailto:hello@jezilrobotics.in">hello@jezilrobotics.in</a> · © 2026 Jezil Robotics</span></div></footer>
 
 <script>
 {
@@ -176,7 +248,7 @@ const caps=[
 ['service-robot-navigation','Autonomous navigation','Mapping, localisation and path planning for robots that move on their own.'],
 ['apartment-power-monitoring','Monitoring and IoT systems','Sensors, data and dashboards, such as power use in every apartment.']];
 const b=document.getElementById('bento');
-b.innerHTML=caps.map(([f,h,p])=>`<article class="tile rv"><div class="ph">Image slot: ${f}</div><img src="images/${f}.jpg" alt="Concept image: ${h}" loading="lazy"><span class="badge">Concept image</span><div class="t"><h3>${h}</h3><p>${p}</p></div></article>`).join('');
+b.innerHTML=caps.map(([f,h,p])=>`<article class="tile rv"><div class="ph">Image slot: ${f}</div><img src="images/${f}.jpg" alt="Concept image: ${h}" loading="lazy" decoding="async"><span class="badge">Concept image</span><div class="t"><h3>${h}</h3><p>${p}</p></div></article>`).join('');
 b.querySelectorAll('img').forEach(i=>{const gone=()=>{i.nextElementSibling.remove();i.remove()};i.addEventListener('error',gone);if(i.complete&&!i.naturalWidth)gone()});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.rv,#steps').forEach(el=>io.observe(el));
@@ -184,5 +256,6 @@ const nav=document.getElementById('nav');const onS=()=>nav.classList.toggle('s',
 }
 </script>
 
+<script src="chatbot.js" defer></script>
 </body>
 </html>
